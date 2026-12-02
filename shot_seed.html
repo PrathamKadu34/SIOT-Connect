@@ -1,0 +1,49 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>seed</title></head><body>
+<script>
+// Screenshot helper: seeds sample data + session, then opens a specific tab.
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2,7);
+const now = () => new Date().toLocaleString();
+const dept = 'Information Technology';
+const users = [
+  {id:'h1', name:'Dr. Pratham N. Kadu', username:'hod.it', pass:'hod123', role:'admin', dept, active:true},
+  {id:'s1', name:'Prof. Mayur P. Bhosale', username:'fac.it', pass:'fac123', role:'subadmin', dept, active:true},
+  {id:'st1', name:'Anuj D. Bhoir', username:'bhoir.anuj', pass:'stu123', role:'student', dept, year:'TY', active:true}
+];
+const DB = {
+  users,
+  notices: [
+    {id:uid(), dept, title:'Mid-Sem Exam Timetable Released', body:'Mid-semester examinations begin 20 Oct 2026. Download the hall ticket from the examination cell.', authorId:'h1', authorName:'Dr. Pratham N. Kadu', authorRole:'admin', date:now(), synced:true}
+  ],
+  assignments: [
+    {id:uid(), dept, title:'Assignment 3 – Data Structures', body:'Implement stack & queue using arrays. Submit by 22 Oct in the lab.', authorId:'s1', authorName:'Prof. Mayur P. Bhosale', authorRole:'subadmin', date:now(), synced:true}
+  ],
+  announcements: [
+    {id:uid(), dept, title:'🏆 Hackathon 2026 Results', body:'Congratulations to Team BytePulse for winning the inter-college hackathon!', authorId:'h1', authorName:'Dr. Pratham N. Kadu', authorRole:'admin', date:now(), synced:true}
+  ],
+  attendance: [
+    {id:'at1', dept, subject:'Data Structures', date:now(), open:false, finalized:true, records:{st1:{status:'present',confirmed:true,confirmedBy:'Prof. Bhosale'}}, synced:true}
+  ],
+  complaints: [
+    {id:uid(), studentId:'st1', dept, text:'The 3rd floor projector in Lab-4 flickers during class. Please get it serviced.', category:'Labs / Equipment', score:0, spam:false, image:null, date:now(), synced:true}
+  ],
+  learn: [
+    {id:uid(), title:'Android App Development Basics', desc:'Learn Kotlin & build your first app', link:'https://developer.android.com', cat:'Coding', image:null}
+  ],
+  certs: [{id:uid(), userId:'st1', name:'Smart India Hackathon Finalist', issuer:'MoE', date:'2026-08-14', note:'', image:null}],
+  done: {st1:[]},
+  activity: [
+    {who:'Prof. Mayur P. Bhosale', role:'subadmin', what:'Added "Assignment 3 – Data Structures"', date:now(), authorId:'s1'},
+    {who:'Dr. Pratham N. Kadu', role:'admin', what:'Added "Mid-Sem Exam Timetable Released"', date:now(), authorId:'h1'}
+  ]
+};
+const params = new URLSearchParams(location.search);
+let sessId = 'h1';
+const role = params.get('role') || 'admin';
+if(role==='subadmin') sessId='s1'; else if(role==='student') sessId='st1';
+localStorage.setItem('siot_db', JSON.stringify(DB));
+localStorage.setItem('siot_session', sessId);
+localStorage.setItem('siot_session_year','TY');
+const tab = params.get('tab') || 'home';
+location.replace('index.html?tab=' + tab);
+</script>
+</body></html>

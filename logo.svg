@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a237e"/><stop offset="1" stop-color="#4a148c"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="110" fill="url(#g)"/>
+  <path d="M256 96l140 50v110c0 74-59 128-140 160-81-32-140-86-140-160V146l140-50z" fill="#ffc107"/>
+  <path d="M256 140c-55 20-85 58-85 108 0 44 34 76 85 96 51-20 85-52 85-96 0-50-30-88-85-108zm0 160c-30 0-51-20-51-52 0-30 20-54 51-68 31 14 51 38 51 68 0 32-21 52-51 52z" fill="#1a237e"/>
+  <text x="256" y="452" text-anchor="middle" font-family="Georgia,serif" font-size="52" font-weight="bold" fill="#ffffff">SIOT</text>
+</svg>

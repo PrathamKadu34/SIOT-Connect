@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SIOT Connect - Project Report</title>
+<style>
+  @page { size: A4; margin: 18mm 16mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 12pt; color:#111; line-height:1.5; margin:0; }
+  h1,h2,h3,h4 { font-family: "Times New Roman", Times, serif; }
+  .page { page-break-after: always; }
+  .page:last-child { page-break-after: auto; }
+  .center { text-align:center; }
+  .title-page { padding-top:10mm; }
+  .logo { width:90px; height:90px; }
+  .small { font-size:10pt; }
+  table { border-collapse: collapse; width:100%; }
+  th, td { border:1px solid #444; padding:6px 8px; font-size:11pt; }
+  th { background:#f0f0f0; }
+  .noborder td, .noborder th { border:none; }
+  h2.chapter { text-align:center; font-size:16pt; margin-top:0; }
+  h3 { font-size:13pt; margin-bottom:4px; }
+  p { margin: 6px 0; text-align: justify; }
+  ul, ol { margin:6px 0 6px 18px; }
+  li { margin:3px 0; text-align:justify; }
+  .toc-item { display:flex; justify-content:space-between; border-bottom:1px dotted #999; padding:3px 0; }
+  figure { margin:14px 0; text-align:center; page-break-inside: avoid; }
+  figcaption { font-size:11pt; font-style:italic; margin-top:6px; }
+  svg { max-width:100%; }
+  .sig { margin-top:40px; display:flex; justify-content:space-between; }
+  .sig div { width:30%; text-align:center; border-top:1px solid #333; padding-top:4px; }
+  .cover-line { border-top:2px solid #1a237e; margin:8px 0; }
+  .bannerhead { width:100%; margin-bottom:12px; }
+</style>
+</head>
+<body>
+
+<!-- ================= TITLE PAGE ================= -->
+<section class="page title-page">
+  <div class="center">
+    <img src="college-banner.jpeg" alt="Saraswati Institute of Technology" style="width:100%; margin-bottom:10px;">
+    <img class="logo" src="college-logo.jpeg" alt="SIOT College Logo">
+    <hr class="cover-line">
+    <p style="font-size:13pt; font-weight:bold; margin:2px 0;">A SEMINAR AND PROJECT INITIATION COURSE</p>
+    <p style="font-size:20pt; font-weight:bold; margin:14px 0 2px;">&ldquo;SMART CAMPUS MANAGEMENT SYSTEM&rdquo;</p>
+    <p style="font-size:17pt; font-weight:bold; margin:2px 0;">&ldquo;SIOT &ndash; Connect&rdquo;</p>
+    <div class="cover-line"></div>
+    <p class="small">As a partial fulfilment of requirement for the award of the</p>
+    <p style="font-weight:bold;">THIRD YEAR DIPLOMA IN</p>
+    <p style="font-weight:bold;">INFORMATION TECHNOLOGY DEPARTMENT</p>
+    <p style="margin-top:18px; font-weight:bold;">SUBMITTED BY</p>
+    <table style="width:80%; margin:0 auto;">
+      <tr><th>Sr. No.</th><th>NAME OF STUDENT</th><th>ROLL NO.</th><th>ENROLLMENT NUMBER</th></tr>
+      <tr><td>1</td><td>Kadu Pratham Narayan</td><td>26</td><td>24112120106</td></tr>
+      <tr><td>2</td><td>Bhosale Mayur Prakash</td><td>27</td><td>24112120107</td></tr>
+      <tr><td>3</td><td>Bhoir Anuj Dnyaneshwar</td><td>38</td><td>24112120119</td></tr>
+      <tr><td>4</td><td>Thakare Akash Laxman</td><td>39</td><td>24112120120</td></tr>
+    </table>
+    <p style="margin-top:24px; font-weight:bold;">UNDER THE GUIDANCE OF</p>
+    <p style="font-weight:bold;">Mrs. Jyoti Shinde</p>
+    <p class="small">(Lecturer &amp; HOD, Information Technology Department)</p>
+    <p style="margin-top:20px; font-weight:bold;">Saraswati Institute of Technology, Kharghar</p>
+    <p class="small">(An affiliated Institute of Maharashtra State Board of Technical Education)</p>
+    <div style="display:flex; align-items:center; justify-content:center; gap:10px; margin-top:6px;">
+      <img src="college-affiliation.png" alt="" style="height:60px;">
+      <img src="logo.svg" alt="SIOT Connect" style="height:48px;">
+    </div>
+    <p style="margin-top:16px; font-weight:bold;">FOR THE ACADEMIC YEAR 2026-2027</p>
+  </div>
+  <div class="sig">
+    <div>Internal Guide Sign</div>
+    <div>HOD Sign</div>
+    <div>Principal Sign</div>
+  </div>
+</section>
+
+<!-- ================= CERTIFICATE ================= -->
+<section class="page">
+  <img class="bannerhead" src="college-banner.jpeg" alt="">
+  <h2 class="chapter">CERTIFICATE</h2>
+  <p>This is to certify that <b>Mr. Kadu Pratham Narayan</b>, <b>Mr. Bhosale Mayur Prakash</b>, <b>Mr. Bhoir Anuj Dnyaneshwar</b> and <b>Mr. Thakare Akash Laxman</b> from <b>Saraswati Institute of Technology, Kharghar</b> having Enrollment Nos. 24112120106, 24112120107, 24112120119 and 24112120120 respectively, have completed the <b>Project Planning Report</b> having title <b>&ldquo;SIOT CONNECT &ndash; SMART CAMPUS MANAGEMENT SYSTEM&rdquo;</b> in a group consisting of <b>four (4)</b> candidates, under the guidance of the Faculty Guide.</p>
+  <p style="margin-top:20px;">The work presented in this report is a genuine effort carried out by the candidates during the academic year 2026-2027.</p>
+  <div class="sig">
+    <div>Name &amp; Signature of Guide<br>Mrs. Jyoti Shinde</div>
+    <div>Name &amp; Signature of HOD<br>Mrs. Jyoti Shinde</div>
+  </div>
+  <div class="sig" style="margin-top:70px;">
+    <div style="width:45%; margin:0 auto;">External Examiner</div>
+  </div>
+</section>
+
+<!-- ================= VISION / MISSION ================= -->
+<section class="page">
+  <img class="bannerhead" src="college-banner.jpeg" alt="">
+  <h2 class="chapter">INSTITUTE VISION &amp; MISSION</h2>
+  <h3>Vision</h3>
+  <p>To excel in the field of technology by creating technocrats with value-based professionalism.</p>
+  <h3>Mission</h3>
+  <ul>
+    <li><b>M1:</b> To provide technical expertise to fulfill the needs of industry.</li>
+    <li><b>M2:</b> To impart ethical values and professional responsibilities.</li>
+    <li><b>M3:</b> To achieve excellence in academics.</li>
+  </ul>
+  <h2 class="chapter" style="margin-top:40px;">INFORMATION TECHNOLOGY DEPARTMENT</h2>
+  <h3>Vision</h3>
+  <p>To visualize the creation of skilled, proficient IT professionals to meet current challenges.</p>
+  <h3>Mission</h3>
+  <ul>
+    <li><b>M1:</b> To encourage young minds for training and entrepreneurship.</li>
+    <li><b>M2:</b> To convey standard education in a rapidly changing environment with ethical values.</li>
+    <li><b>M3:</b> To provide an environment where students can continuously learn, apply and communicate knowledge.</li>
+  </ul>
+</section>
+
+<!-- ================= PO ================= -->
+<section class="page">
+  <img class="bannerhead" src="college-banner.jpeg" alt="">
+  <h2 class="chapter">INFORMATION TECHNOLOGY DEPARTMENT</h2>
+  <h3 style="text-align:center;">PROGRAMME OUTCOMES</h3>
+  <p><b>PO1: Basic and Discipline specific knowledge:</b> Apply knowledge of basic mathematics, science and engineering fundamentals and engineering specialization to solve engineering problems.</p>
+  <p><b>PO2: Problem analysis:</b> Identify and analyze well-defined engineering problems using codified standard methods.</p>
+  <p><b>PO3: Design / development of solutions:</b> Design solutions for well-defined technical problems and assist with the design of system components or processes to meet specified needs.</p>
+  <p><b>PO4: Engineering Tools, Experimentation and Testing:</b> Apply modern engineering tools and appropriate techniques to conduct standard tests and measurements.</p>
+  <p><b>PO5: Engineering practices for society, sustainability and environment:</b> Apply appropriate technology in the context of society, sustainability, environment and ethical practices.</p>
+  <p><b>PO6: Project Management:</b> Use engineering management principles individually, as a team member or a leader to manage projects and effectively communicate about well-defined engineering activities.</p>
+  <p><b>PO7: Life-long learning:</b> Ability to analyze individual needs and engage in updating in the context of technological changes.</p>
+</section>
+
+<!-- ================= PEO / PSO ================= -->
+<section class="page">
+  <img class="bannerhead" src="college-banner.jpeg" alt="">
+  <h2 class="chapter">PROGRAMME EDUCATIONAL OBJECTIVES &amp; PROGRAMME SPECIFIC OUTCOMES</h2>
+  <h3>Programme Educational Objectives</h3>
+  <p><b>PEO1:</b> Provide socially responsible, environment friendly solutions to Information Technology related broad-based problems adapting professional ethics.</p>
+  <p><b>PEO2:</b> Adapt state-of-the-art Information Technology broad-based techniques to work in multidisciplinary work environments.</p>
+  <p><b>PEO3:</b> Solve broad-based problems individually and as a team member, communicating effectively in the world of work.</p>
+  <h3 style="margin-top:20px;">Programme Specific Outcomes</h3>
+  <p><b>PSO1: Modern Information Technology:</b> Use latest technologies for operation and application of information.</p>
+  <p><b>PSO2: Information Technology Process:</b> Maintain the information processes using modern information and communication technologies.</p>
+</section>
+
+<!-- ================= ACKNOWLEDGEMENT ================= -->
+<section class="page">
+  <img class="bannerhead" src="college-banner.jpeg" alt="">
+  <h2 class="chapter">Acknowledgement</h2>
+  <p>We would like to thank all the people who gave their guidance in the completion of this project and <b>Mrs. Jyoti Shinde</b> (Project Co-Ordinator) for giving us the opportunity to work under her guidance and helping us gain the experience of major project making. Our sincere thanks to our internal project guide, <b>Mrs. Jyoti Shinde</b>, for giving us valuable inputs and ideas right from the selection of our project till its successful completion.</p>
+  <p>We thank <b>Mrs. Jyoti Shinde</b> (HOD, Information Technology Department) for her ongoing support and encouragement in every aspect. Last but not the least, the entire staff of the Department of Information Technology for guiding our thoughts and vision.</p>
+  <p>The successful completion of our project would not have been possible without the dedicated support from all the mentors and guides. We also thank our friends and family for their constant encouragement and cooperation throughout the development of &ldquo;SIOT Connect &ndash; Smart Campus Management System&rdquo;.</p>
+  <div class="sig" style="margin-top:60px;">
+    <div>Kadu Pratham N.</div>
+    <div>Bhosale Mayur P.</div>
+  </div>
+  <div class="sig" style="margin-top:50px;">
+    <div>Bhoir Anuj D.</div>
+    <div>Thakare Akash L.</div>
+  </div>
+</section>
+
+<!-- ================= ABSTRACT ================= -->
+<section class="page">
+  <h2 class="chapter">ABSTRACT</h2>
+  <p>The rapid growth of digital technology has significantly changed the way educational institutions manage academic and administrative activities. Traditional campus management systems often depend on physical notices, manual attendance records, separate communication channels and paperwork. These methods can be time-consuming, difficult to maintain and inefficient for students and teaching staff.</p>
+  <p>The proposed project, <b>&ldquo;SIOT Connect &ndash; Smart Campus Management System&rdquo;</b>, is an Android-based mobile application designed specifically for Saraswati Institute of Technology, Kharghar. The application provides a centralized platform for students, teaching staff, Heads of Departments and the Principal to manage and access academic information.</p>
+  <p>The system supports multiple departments including Information Technology, Computer Engineering, Mechanical Engineering, Civil Engineering and Automobile Engineering. Each department has its own HOD and teaching staff. The system uses role-based access control and department-based data isolation to ensure that users can access only the information for which they have permission.</p>
+  <p>The application provides separate login facilities for Student, Teacher/Staff, HOD and Principal. Students can view notices, announcements, assignments, notes, attendance, learning resources and reports. Students cannot modify official academic information. Teachers can manage students assigned to them, upload assignments and notes, publish permitted notices and submit attendance. HODs have administrative control over their respective departments and can manage staff activities. The Principal has access to college-wide information and can publish common notices.</p>
+  <p>The system also provides a complaint and reporting module. Students can submit complaints through the application. Complaints are displayed anonymously to staff members, while authorized HOD/Principal-level administrators can identify the student when required. A spam detection mechanism identifies suspicious or repeated complaint submissions and flags them for review.</p>
+  <p>Another important feature is the Learning Hub, through which students can access educational resources and develop additional technical skills. Students can also upload and maintain their certificates in their personal profile. These certificates are private and are visible only to the respective student.</p>
+  <p>The application follows an offline-first approach. Previously synchronized information can be viewed without an active internet connection, while operations such as uploading assignments, notices, attendance, images, complaints and certificates require internet connectivity. Data synchronization is performed automatically when connectivity becomes available.</p>
+  <p>The system uses a modern mobile frontend, backend APIs, database management and role-based authorization. The project aims to provide a professional, scalable, secure and user-friendly smart campus platform that reduces paperwork, improves communication and provides centralized access to academic information.</p>
+</section>
+
+<!-- ================= TOC ================= -->
+<section class="page">
+  <h2 class="chapter">Table of Contents</h2>
+  <div class="toc-item"><span>Title Page</span><span>i</span></div>
+  <div class="toc-item"><span>Certificate of the Guide</span><span>ii</span></div>
+  <div class="toc-item"><span>Acknowledgement</span><span>iii</span></div>
+  <div class="toc-item"><span>Abstract</span><span>iv</span></div>
+  <div class="toc-item"><span>Index</span><span>v</span></div>
+  <div class="toc-item"><span>List of Figures</span><span>vi</span></div>
+  <div class="toc-item"><span>List of Tables</span><span>vii</span></div>
+
+  <h3 style="margin-top:24px;">INDEX</h3>
+  <table>
+    <tr><th>Chapter</th><th>Topic</th><th>Page</th></tr>
+    <tr><td>1</td><td>Introduction</td><td>1</td></tr>
+    <tr><td>1.1</td><td>Introduction</td><td>1</td></tr>
+    <tr><td>1.2</td><td>Application Requirements</td><td>3</td></tr>
+    <tr><td>2</td><td>Literature Survey</td><td>6</td></tr>
+    <tr><td>2.1</td><td>Literature Survey</td><td>6</td></tr>
+    <tr><td>2.2</td><td>Problem Statement</td><td>8</td></tr>
+    <tr><td>2.3</td><td>Specification</td><td>10</td></tr>
+    <tr><td>3</td><td>Proposed Detail</td><td>12</td></tr>
+    <tr><td>3.1</td><td>Proposed Methodology</td><td>12</td></tr>
+    <tr><td>3.2</td><td>Action Plan</td><td>15</td></tr>
+    <tr><td>4</td><td>Advantages and Disadvantages</td><td>17</td></tr>
+    <tr><td>5</td><td>Conclusion</td><td>18</td></tr>
+    <tr><td>6</td><td>References</td><td>19</td></tr>
+  </table>
+</section>
+
+<!-- ================= LIST OF FIGURES ================= -->
+<section class="page">
+  <h2 class="chapter">List of Figures</h2>
+  <table>
+    <tr><th>Fig. No.</th><th>Title</th></tr>
+    <tr><td>Figure 1</td><td>SIOT Connect Application Architecture</td></tr>
+    <tr><td>Figure 2</td><td>SIOT Connect User Login Flow</td></tr>
+    <tr><td>Figure 3</td><td>Department-Based Access Control</td></tr>
+    <tr><td>Figure 4</td><td>Student Application Workflow</td></tr>
+    <tr><td>Figure 5</td><td>Teacher / Sub-admin Workflow</td></tr>
+    <tr><td>Figure 6</td><td>HOD / Admin Workflow</td></tr>
+    <tr><td>Figure 7</td><td>Principal Workflow</td></tr>
+    <tr><td>Figure 8</td><td>Complaint and Spam Detection Workflow</td></tr>
+    <tr><td>Figure 9</td><td>Offline Synchronization Architecture</td></tr>
+    <tr><td>Figure 10</td><td>SIOT Connect Database Relationship Model</td></tr>
+  </table>
+
+  <h2 class="chapter" style="margin-top:40px;">List of Tables</h2>
+  <table>
+    <tr><th>Table No.</th><th>Title</th></tr>
+    <tr><td>Table 1</td><td>User Roles and Permissions Matrix</td></tr>
+    <tr><td>Table 2</td><td>Hardware Requirements</td></tr>
+    <tr><td>Table 3</td><td>Software Requirements</td></tr>
+    <tr><td>Table 4</td><td>Action Plan / Project Schedule</td></tr>
+  </table>
+</section>
+
+<!-- ================= CHAPTER 1 ================= -->
+<section class="page">
+  <h2 class="chapter">Chapter-1</h2>
+  <h2 class="chapter" style="margin-top:0;">Introduction</h2>
+  <h3>1.1 Introduction</h3>
+  <p>In today&rsquo;s digital era, educational institutions are increasingly adopting information technology to improve academic administration, communication and student services. Mobile applications have become an effective method for providing information directly to users.</p>
+  <p>At present, many academic activities depend on physical notices, classroom announcements, manual attendance registers, messaging applications and separate systems. This creates difficulties in maintaining information, distributing updates and ensuring that the correct information reaches the correct users.</p>
+  <p>The proposed project, <b>SIOT Connect &ndash; Smart Campus Management System</b>, aims to provide a centralized Android application for Saraswati Institute of Technology, Kharghar. The application connects students, teachers, HODs and the Principal through a structured digital platform.</p>
+  <p>The application is designed to manage:</p>
+  <ul>
+    <li>Notices and Announcements</li>
+    <li>Assignments and Notes</li>
+    <li>Attendance</li>
+    <li>Student, Staff and Department information</li>
+    <li>Learning resources and Certificates</li>
+    <li>Complaints and Reports</li>
+    <li>Images and documents</li>
+  </ul>
+  <p>The system also provides controlled access based on user role and department.</p>
+  <figure>
+    <svg viewBox="0 0 620 220" width="560" xmlns="http://www.w3.org/2000/svg">
+      <rect x="10" y="10" width="600" height="200" fill="#f7f7ff" stroke="#1a237e"/>
+      <text x="310" y="32" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a237e">SIOT CONNECT - SYSTEM OVERVIEW</text>
+      <rect x="35" y="55" width="150" height="70" fill="#fff" stroke="#4a148c"/>
+      <text x="110" y="80" text-anchor="middle" font-size="11" font-weight="bold">Mobile Application</text>
+      <text x="110" y="98" text-anchor="middle" font-size="10">(Students / Staff / HOD)</text>
+      <text x="110" y="114" text-anchor="middle" font-size="10">Offline Cache + UI</text>
+      <rect x="235" y="55" width="150" height="70" fill="#fff" stroke="#4a148c"/>
+      <text x="310" y="80" text-anchor="middle" font-size="11" font-weight="bold">Backend APIs</text>
+      <text x="310" y="98" text-anchor="middle" font-size="10">Authentication</text>
+      <text x="310" y="114" text-anchor="middle" font-size="10">Role &amp; Department Control</text>
+      <rect x="435" y="55" width="150" height="70" fill="#fff" stroke="#4a148c"/>
+      <text x="510" y="80" text-anchor="middle" font-size="11" font-weight="bold">Central Database</text>
+      <text x="510" y="98" text-anchor="middle" font-size="10">Users, Content,</text>
+      <text x="510" y="114" text-anchor="middle" font-size="10">Attendance, Complaints</text>
+      <line x1="185" y1="90" x2="235" y2="90" stroke="#1a237e" stroke-width="2" marker-end="url(#ar)"/>
+      <line x1="385" y1="90" x2="435" y2="90" stroke="#1a237e" stroke-width="2" marker-end="url(#ar)"/>
+      <line x1="435" y1="105" x2="385" y2="105" stroke="#1a237e" stroke-width="2" marker-end="url(#ar)"/>
+      <line x1="235" y1="120" x2="185" y2="120" stroke="#1a237e" stroke-width="2" marker-end="url(#ar)"/>
+      <text x="310" y="165" text-anchor="middle" font-size="10">Modules: Notices | Assignments | Attendance | Learning Hub | Complaints | Certificates</text>
+      <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a237e"/></marker></defs>
+    </svg>
+    <figcaption>Figure 1: SIOT Connect Application Architecture</figcaption>
+  </figure>
+</section>
+
+<section class="page">
+  <h3>1.2 Application Requirements</h3>
+  <p>The successful development of SIOT Connect requires appropriate hardware, software, database, networking and development resources. The application is intended to function as a professional Android application while maintaining a secure backend and centralized database.</p>
+  <h3>A. Hardware Requirements</h3>
+  <p>For development, a computer with sufficient processing capability is required. A minimum Intel Core i5 or equivalent AMD Ryzen processor is recommended. Since Android Studio, backend development tools, database tools and testing utilities may run simultaneously, 8 GB RAM is the minimum recommended configuration, while 16 GB RAM provides better development performance.</p>
+  <p>A solid-state drive is recommended because Android Studio, SDK packages, Gradle builds and project files require considerable storage and frequent disk operations. A minimum of 256 GB SSD storage is recommended.</p>
+  <p>An Android smartphone is required for real-device testing. Testing on physical devices is important because application performance, screen dimensions, Android versions and hardware characteristics can vary between devices.</p>
+  <p>An internet connection is required during development for downloading Android SDK packages, libraries, dependencies and backend packages. Internet access is also required by the application when uploading or synchronizing data.</p>
+  <table>
+    <caption class="small" style="caption-side:bottom;">Table 2: Hardware Requirements</caption>
+    <tr><th>Component</th><th>Minimum</th><th>Recommended</th></tr>
+    <tr><td>Processor</td><td>Intel Core i5 / Ryzen 5</td><td>Intel Core i7 / Ryzen 7</td></tr>
+    <tr><td>RAM</td><td>8 GB</td><td>16 GB</td></tr>
+    <tr><td>Storage</td><td>256 GB SSD</td><td>512 GB SSD</td></tr>
+    <tr><td>Android Device</td><td>Android 8.0 (API 26)</td><td>Android 12 or above</td></tr>
+    <tr><td>Internet</td><td>4 Mbps</td><td>10 Mbps or above</td></tr>
+  </table>
+  <h3>B. Software Requirements</h3>
+  <p>The frontend of the application is developed as a modern Android application. Components include a mobile UI layer, local storage for offline records and background synchronization support. The application logic is written using modern programming practices supporting role-based access control.</p>
+  <p>For local storage, a device-side database is used so that the application can store synchronized information locally, allowing users to continue viewing previously downloaded information when there is no internet connection.</p>
+  <p>The backend is developed using Node.js with Express.js. Node.js provides the server-side runtime while Express.js is used to develop REST APIs. The centralized database uses PostgreSQL, which is suitable for storing structured information such as students, teachers, departments, assignments, attendance, notices and complaints. Prisma ORM is used to simplify database interaction from the backend.</p>
+  <table>
+    <caption class="small" style="caption-side:bottom;">Table 3: Software Requirements</caption>
+    <tr><th>Layer</th><th>Technology</th></tr>
+    <tr><td>Mobile Frontend</td><td>Android (Kotlin / WebView based UI), PWA design principles</td></tr>
+    <tr><td>Packaging</td><td>Capacitor / Android SDK (APK)</td></tr>
+    <tr><td>Local Storage</td><td>On-device storage / Room-style structured storage</td></tr>
+    <tr><td>Backend</td><td>Node.js + Express.js (REST APIs)</td></tr>
+    <tr><td>Database</td><td>PostgreSQL + Prisma ORM</td></tr>
+    <tr><td>Tools</td><td>Android Studio, Git, GitHub, Postman, Figma</td></tr>
+  </table>
+</section>
+
+<section class="page">
+  <h3>C. Development Tools</h3>
+  <ul>
+    <li>Android Studio, Android SDK and Android Debug Bridge</li>
+    <li>Node.js, Express.js, PostgreSQL and Prisma</li>
+    <li>Git and GitHub for version control and collaborative development between the four project members</li>
+    <li>Postman for testing backend APIs before integrating them with the Android application</li>
+    <li>Figma and Canva for UI/UX design and documentation</li>
+  </ul>
+  <h3>D. Functional Requirements</h3>
+  <ul>
+    <li>The system should provide secure login functionality for all authorized users.</li>
+    <li>The Student should be able to view notices, assignments, notes, attendance, news, learning resources, complaints, certificates and profile.</li>
+    <li>Students must not be able to modify official academic information.</li>
+    <li>Teachers should be able to manage permitted academic information for their department.</li>
+    <li>HODs should manage their respective departments, including staff accounts.</li>
+    <li>The Principal should have college-wide access.</li>
+    <li>The system should allow image and document uploads.</li>
+    <li>The complaint module should allow students to submit reports anonymously to staff.</li>
+    <li>The spam detection system should identify suspicious complaint submissions.</li>
+    <li>The application should support offline viewing of previously synchronized information.</li>
+  </ul>
+  <h3>E. Non-Functional Requirements</h3>
+  <p>The application should be secure, reliable, scalable, user-friendly, responsive, maintainable and efficient, and compatible with supported Android devices. The backend should validate every sensitive request instead of relying only on frontend restrictions.</p>
+  <figure>
+    <svg viewBox="0 0 620 150" width="560" xmlns="http://www.w3.org/2000/svg">
+      <rect x="10" y="10" width="600" height="130" fill="#f7f7ff" stroke="#1a237e"/>
+      <text x="310" y="32" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a237e">USER ROLES</text>
+      <rect x="30" y="50" width="130" height="70" fill="#fff" stroke="#4a148c"/><text x="95" y="78" text-anchor="middle" font-size="11" font-weight="bold">Student</text><text x="95" y="96" text-anchor="middle" font-size="9">View only + Complaints</text><text x="95" y="110" text-anchor="middle" font-size="9">Learning &amp; Certificates</text>
+      <rect x="175" y="50" width="130" height="70" fill="#fff" stroke="#4a148c"/><text x="240" y="78" text-anchor="middle" font-size="11" font-weight="bold">Sub-admin</text><text x="240" y="96" text-anchor="middle" font-size="9">Publish content</text><text x="240" y="110" text-anchor="middle" font-size="9">Verify attendance</text>
+      <rect x="320" y="50" width="130" height="70" fill="#fff" stroke="#4a148c"/><text x="385" y="78" text-anchor="middle" font-size="11" font-weight="bold">Admin (HOD)</text><text x="385" y="96" text-anchor="middle" font-size="9">Department control</text><text x="385" y="110" text-anchor="middle" font-size="9">Manage staff</text>
+      <rect x="465" y="50" width="130" height="70" fill="#fff" stroke="#4a148c"/><text x="530" y="78" text-anchor="middle" font-size="11" font-weight="bold">Principal</text><text x="530" y="96" text-anchor="middle" font-size="9">College-wide view</text><text x="530" y="110" text-anchor="middle" font-size="9">(Planned role)</text>
+    </svg>
+    <figcaption>Figure 2: SIOT Connect User Login Flow (Role Entry Points)</figcaption>
+  </figure>
+</section>
+
+<!-- ================= CHAPTER 2 ================= -->
+<section class="page">
+  <h2 class="chapter">Chapter-2</h2>
+  <h2 class="chapter" style="margin-top:0;">Literature Review</h2>
+  <h3>2.1 Literature Survey</h3>
+  <p>The increasing use of smartphones and cloud-based technologies has changed the way educational institutions manage information. Mobile applications have become an important method for delivering academic information because smartphones are widely used by students and teachers.</p>
+  <p>Traditional academic management systems usually focus on specific functions such as attendance, examination management or student records. However, a smart campus system attempts to combine several academic and administrative functions into a centralized platform.</p>
+  <p>Digital notice management systems allow institutions to publish information electronically rather than relying entirely on physical notice boards. Students can receive information without physically visiting a notice board. Similarly, digital assignment systems allow teachers to upload assignments and students to access them from their devices.</p>
+  <p>Attendance management is another important area. Traditional attendance is often maintained using registers or spreadsheets. Digital attendance systems can store attendance records in a centralized database, making them easier to retrieve and analyze.</p>
+  <p>Mobile learning systems provide students with access to educational resources beyond classroom hours. A Learning Hub within a campus application can therefore provide students with additional educational resources.</p>
+  <p>Complaint management systems are also useful in educational institutions. A digital complaint system provides students with a structured method of reporting problems. Privacy is particularly important because students may hesitate to report certain problems if their identity is immediately visible to all staff members.</p>
+  <p>The proposed SIOT Connect system combines these concepts into one application.</p>
+  <p>A major difference between a general campus application and SIOT Connect is the department-based authorization structure. The application is designed around the actual departmental organization of the institute. The five departments considered in the project are Information Technology, Computer Engineering, Mechanical Engineering, Civil Engineering and Automobile Engineering.</p>
+  <p>Each department has its own HOD and teaching staff. Therefore, the system must distinguish between departmental data. For example, an Information Technology HOD should be able to manage Information Technology students, staff, assignments, notices and attendance. However, that HOD should not have unrestricted access to private information belonging to the Mechanical Engineering department.</p>
+  <p>The Principal requires a broader view because the Principal is responsible for the college as a whole. Therefore, the system uses hierarchical authorization.</p>
+  <figure>
+    <svg viewBox="0 0 620 220" width="560" xmlns="http://www.w3.org/2000/svg">
+      <rect x="10" y="10" width="600" height="200" fill="#f7f7ff" stroke="#1a237e"/>
+      <text x="310" y="30" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a237e">DEPARTMENT-BASED ACCESS CONTROL</text>
+      <rect x="230" y="42" width="160" height="40" fill="#1a237e"/><text x="310" y="67" text-anchor="middle" font-size="11" fill="#fff" font-weight="bold">Saraswati Institute of Technology</text>
+      <rect x="20" y="120" width="112" height="70" fill="#fff" stroke="#4a148c"/><text x="76" y="148" text-anchor="middle" font-size="10" font-weight="bold">IT</text><text x="76" y="164" text-anchor="middle" font-size="8">HOD + Staff</text><text x="76" y="178" text-anchor="middle" font-size="8">Own data only</text>
+      <rect x="142" y="120" width="112" height="70" fill="#fff" stroke="#4a148c"/><text x="198" y="148" text-anchor="middle" font-size="10" font-weight="bold">Computer</text><text x="198" y="164" text-anchor="middle" font-size="8">HOD + Staff</text><text x="198" y="178" text-anchor="middle" font-size="8">Own data only</text>
+      <rect x="264" y="120" width="112" height="70" fill="#fff" stroke="#4a148c"/><text x="320" y="148" text-anchor="middle" font-size="10" font-weight="bold">Mechanical</text><text x="320" y="164" text-anchor="middle" font-size="8">HOD + Staff</text><text x="320" y="178" text-anchor="middle" font-size="8">Own data only</text>
+      <rect x="386" y="120" width="112" height="70" fill="#fff" stroke="#4a148c"/><text x="442" y="148" text-anchor="middle" font-size="10" font-weight="bold">Civil</text><text x="442" y="164" text-anchor="middle" font-size="8">HOD + Staff</text><text x="442" y="178" text-anchor="middle" font-size="8">Own data only</text>
+      <rect x="508" y="120" width="92" height="70" fill="#fff" stroke="#4a148c"/><text x="554" y="148" text-anchor="middle" font-size="10" font-weight="bold">Automobile</text><text x="554" y="164" text-anchor="middle" font-size="8">HOD + Staff</text><text x="554" y="178" text-anchor="middle" font-size="8">Own data only</text>
+      <line x1="310" y1="82" x2="310" y2="100" stroke="#1a237e" stroke-width="2"/>
+      <line x1="76" y1="100" x2="554" y2="100" stroke="#1a237e" stroke-width="2"/>
+      <line x1="76" y1="100" x2="76" y2="120" stroke="#1a237e" stroke-width="2"/>
+      <line x1="198" y1="100" x2="198" y2="120" stroke="#1a237e" stroke-width="2"/>
+      <line x1="320" y1="100" x2="320" y2="120" stroke="#1a237e" stroke-width="2"/>
+      <line x1="442" y1="100" x2="442" y2="120" stroke="#1a237e" stroke-width="2"/>
+      <line x1="554" y1="100" x2="554" y2="120" stroke="#1a237e" stroke-width="2"/>
+    </svg>
+    <figcaption>Figure 3: Department-Based Access Control</figcaption>
+  </figure>
+  <p>The literature and existing digital management concepts demonstrate that centralized systems can improve accessibility and reduce manual work. However, a successful campus system also requires security, usability, data privacy and scalability. The proposed system therefore combines mobile application development with backend authorization and database management.</p>
+  <p>Another important concept is offline access. Educational applications may not always have continuous connectivity. Therefore, SIOT Connect is designed so that previously synchronized data remains available locally. This is particularly useful for students who want to view notes, assignments or previously downloaded notices without an active connection.</p>
+  <p>The application also introduces a complaint spam detection concept. In a digital complaint system, repeated or irrelevant submissions can create unnecessary administrative work. A spam detection mechanism helps identify suspicious submissions before they are treated as normal complaints.</p>
+  <p>Overall, the literature survey indicates that digital academic systems can improve information accessibility, communication and administrative efficiency. SIOT Connect extends these ideas by combining academic management, department isolation, complaint privacy, learning resources and offline access into one mobile application.</p>
+</section>
+
+<section class="page">
+  <h3>2.2 Problem Statement</h3>
+  <p>Educational institutions manage a large amount of academic information every day. Students need to receive assignments, notices, announcements, notes and attendance information. Teachers need to distribute academic content and maintain student records. HODs need to manage their departments, while the Principal needs access to college-wide information.</p>
+  <p>When these activities are managed using separate physical and digital methods, several problems can occur.</p>
+  <ul>
+    <li><b>Information distribution:</b> Physical notices require students to be present at the institution. If a student misses a notice, important information may not reach them.</li>
+    <li><b>Assignment management:</b> Teachers may distribute assignments using printed papers or separate messaging groups, making it difficult to maintain a centralized record.</li>
+    <li><b>Attendance tracking:</b> Manual attendance registers require physical storage and manual calculation, and students may have difficulty obtaining accurate attendance information.</li>
+    <li><b>Department management:</b> A system that does not properly isolate departmental information can create privacy and security problems.</li>
+    <li><b>Complaint handling:</b> Without anonymity, students hesitate to report genuine problems, while repeated or irrelevant complaints consume administrative time.</li>
+    <li><b>Connectivity:</b> Students may not always have internet access but still need to read previously published academic information.</li>
+  </ul>
+  <p>Therefore, the proposed system must implement department-level access control along with reliable content management, anonymous complaint handling, spam detection and offline viewing.</p>
+  <figure>
+    <svg viewBox="0 0 620 200" width="560" xmlns="http://www.w3.org/2000/svg">
+      <rect x="10" y="10" width="600" height="180" fill="#f7f7ff" stroke="#1a237e"/>
+      <text x="310" y="30" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a237e">EXISTING PROBLEMS vs PROPOSED SOLUTION</text>
+      <rect x="30" y="45" width="255" height="130" fill="#fff" stroke="#b71c1c"/>
+      <text x="157" y="65" text-anchor="middle" font-size="11" font-weight="bold" fill="#b71c1c">Existing System</text>
+      <text x="45" y="88" font-size="10">- Physical notice boards</text>
+      <text x="45" y="106" font-size="10">- Manual attendance registers</text>
+      <text x="45" y="124" font-size="10">- Scattered messaging groups</text>
+      <text x="45" y="142" font-size="10">- No complaint privacy</text>
+      <text x="45" y="160" font-size="10">- Internet always required</text>
+      <rect x="335" y="45" width="255" height="130" fill="#fff" stroke="#1b5e20"/>
+      <text x="462" y="65" text-anchor="middle" font-size="11" font-weight="bold" fill="#1b5e20">SIOT Connect</text>
+      <text x="350" y="88" font-size="10">- Central digital notices &amp; news</text>
+      <text x="350" y="106" font-size="10">- Staff-verified attendance</text>
+      <text x="350" y="124" font-size="10">- One official campus app</text>
+      <text x="350" y="142" font-size="10">- Anonymous + spam-filtered complaints</text>
+      <text x="350" y="160" font-size="10">- Offline viewing of synced data</text>
+    </svg>
+    <figcaption>Figure 4: Student Application Workflow (Problem vs Solution)</figcaption>
+  </figure>
+</section>
+
+<section class="page">
+  <h3>2.3 Specification</h3>
+  <p>The SIOT Connect application is specified as a multi-user, role-based Android campus management system with the following specifications.</p>
+  <table>
+    <caption class="small" style="caption-side:bottom;">Table 1: User Roles and Permissions Matrix</caption>
+    <tr><th>Function</th><th>Student</th><th>Sub-admin (Staff)</th><th>Admin (HOD)</th></tr>
+    <tr><td>View notices / assignments / news</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>Publish / edit / delete content</td><td>No</td><td>Yes (own items)</td><td>Yes (department)</td></tr>
+    <tr><td>Verify &amp; upload attendance</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>Edit staff activity</td><td>No</td><td>No</td><td>Yes</td></tr>
+    <tr><td>Add / remove sub-admins</td><td>No</td><td>No</td><td>Yes</td></tr>
+    <tr><td>Create student accounts</td><td>No</td><td>No</td><td>Yes</td></tr>
+    <tr><td>Submit complaints</td><td>Yes</td><td>No</td><td>No</td></tr>
+    <tr><td>View complaint identity</td><td>Own only</td><td>Anonymous</td><td>Real name</td></tr>
+    <tr><td>Certificates (private)</td><td>Own only</td><td>No</td><td>No</td></tr>
+    <tr><td>Learning resources</td><td>View &amp; track</td><td>Add</td><td>Add / remove</td></tr>
+  </table>
+  <p style="margin-top:14px;"><b>Technology specification:</b> mobile-first Android application packaged as an APK, offline storage on the device, REST-based backend, relational database, role-based authorization with department-level isolation.</p>
+  <p><b>Security specification:</b> authentication for every role, server-side validation of sensitive requests, department-scoped queries, and restricted visibility of complaints and certificates.</p>
+  <p><b>Performance specification:</b> application should launch and display cached content quickly, synchronize in the background and remain responsive on entry-level Android devices.</p>
+</section>
+
+<!-- ================= CHAPTER 3 ================= -->
+<section class="page">
+  <h2 class="chapter">Chapter-3</h2>
+  <h2 class="chapter" style="margin-top:0;">Proposed Detail</h2>
+  <h3>3.1 Proposed Methodology</h3>
+  <p>The project follows an incremental development methodology, where each module is designed, implemented and tested in stages. The methodology consists of requirement analysis, system design, implementation, testing and deployment.</p>
+  <p><b>Step 1 &ndash; Requirement Analysis:</b> Studying the actual working of the institute, identifying the roles (Student, Staff, HOD, Principal), departments and the information that each role must access.</p>
+  <p><b>Step 2 &ndash; System Design:</b> Designing the database schema, role-based access rules, department isolation, API endpoints, screen flows and offline synchronization strategy.</p>
+  <p><b>Step 3 &ndash; Implementation:</b> Developing the mobile application screens, the authentication system, the content modules (notices, announcements, assignments, notes), the attendance module with staff verification and the complaint module with spam detection.</p>
+  <p><b>Step 4 &ndash; Testing:</b> Testing each module on real Android devices, verifying department isolation, checking offline behaviour by disabling connectivity and validating uploads on reconnection.</p>
+  <p><b>Step 5 &ndash; Deployment:</b> Packaging the application as an installable APK and distributing it to users for campus use.</p>
+  <p><b>Modules of the system:</b></p>
+  <ul>
+    <li><b>Authentication Module:</b> Role-based login for students, staff and HODs.</li>
+    <li><b>Notice, Announcement and Assignment Module:</b> Publish, edit, manage and delete content with image attachments.</li>
+    <li><b>Attendance Module:</b> Staff verifies that a student is physically present and uploads the final attendance.</li>
+    <li><b>Learning Hub:</b> Skill-based resources with progress tracking for students.</li>
+    <li><b>Certificate Module:</b> Private certificate storage visible only to the owning student.</li>
+    <li><b>Complaint Module:</b> Anonymous complaints for staff, identified to HOD, with spam detection.</li>
+    <li><b>Offline Module:</b> Cached viewing without internet and automatic synchronization on reconnection.</li>
+    <li><b>User Management Module:</b> HODs add or remove sub-admins and create student accounts.</li>
+  </ul>
+</section>
+
+<section class="page">
+  <figure>
+    <svg viewBox="0 0 620 180" width="560" xmlns="http://www.w3.org/2000/svg">
+      <rect x="10" y="10" width="600" height="160" fill="#f7f7ff" stroke="#1a237e"/>
+      <text x="310" y="30" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a237e">ATTENDANCE VERIFICATION WORKFLOW</text>
+      <rect x="25" y="55" width="130" height="50" fill="#fff" stroke="#4a148c"/><text x="90" y="78" text-anchor="middle" font-size="10">Staff opens</text><text x="90" y="93" text-anchor="middle" font-size="10">attendance session</text>
+      <rect x="180" y="55" width="130" height="50" fill="#fff" stroke="#4a148c"/><text x="245" y="78" text-anchor="middle" font-size="10">Faculty verifies</text><text x="245" y="93" text-anchor="middle" font-size="10">each student</text>
+      <rect x="335" y="55" width="130" height="50" fill="#fff" stroke="#4a148c"/><text x="400" y="78" text-anchor="middle" font-size="10">Confirm Present /</text><text x="400" y="93" text-anchor="middle" font-size="10">Absent</text>
+      <rect x="490" y="55" width="105" height="50" fill="#fff" stroke="#1b5e20"/><text x="542" y="78" text-anchor="middle" font-size="10">Upload final</text><text x="542" y="93" text-anchor="middle" font-size="10">attendance</text>
+      <line x1="155" y1="80" x2="180" y2="80" stroke="#1a237e" stroke-width="2" marker-end="url(#a2)"/>
+      <line x1="310" y1="80" x2="335" y2="80" stroke="#1a237e" stroke-width="2" marker-end="url(#a2)"/>
+      <line x1="465" y1="80" x2="490" y2="80" stroke="#1a237e" stroke-width="2" marker-end="url(#a2)"/>
+      <text x="310" y="140" text-anchor="middle" font-size="10">Student then views the verified record on their device (View only)</text>
+      <defs><marker id="a2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a237e"/></marker></defs>
+    </svg>
+    <figcaption>Figure 5: Teacher / Sub-admin Workflow (Attendance Verification)</figcaption>
+  </figure>
+  <figure>
+    <svg viewBox="0 0 620 260" width="560" xmlns="http://www.w3.org/2000/svg">
+      <rect x="10" y="10" width="600" height="240" fill="#f7f7ff" stroke="#1a237e"/>
+      <text x="310" y="30" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a237e">HOD / ADMIN WORKFLOW</text>
+      <rect x="230" y="45" width="160" height="38" fill="#1a237e"/><text x="310" y="69" text-anchor="middle" font-size="10" fill="#fff">HOD Login</text>
+      <rect x="40" y="115" width="160" height="55" fill="#fff" stroke="#4a148c"/><text x="120" y="138" text-anchor="middle" font-size="10">Manage department</text><text x="120" y="153" text-anchor="middle" font-size="10">content &amp; attendance</text>
+      <rect x="230" y="115" width="160" height="55" fill="#fff" stroke="#4a148c"/><text x="310" y="138" text-anchor="middle" font-size="10">Manage staff &amp;</text><text x="310" y="153" text-anchor="middle" font-size="10">student accounts</text>
+      <rect x="420" y="115" width="160" height="55" fill="#fff" stroke="#4a148c"/><text x="500" y="138" text-anchor="middle" font-size="10">View complaints</text><text x="500" y="153" text-anchor="middle" font-size="10">with real identity</text>
+      <rect x="230" y="195" width="160" height="42" fill="#fff" stroke="#1b5e20"/><text x="310" y="221" text-anchor="middle" font-size="10">Department data isolation enforced</text>
+      <line x1="310" y1="83" x2="310" y2="100" stroke="#1a237e" stroke-width="2"/>
+      <line x1="120" y1="100" x2="500" y2="100" stroke="#1a237e" stroke-width="2"/>
+      <line x1="120" y1="100" x2="120" y2="115" stroke="#1a237e" stroke-width="2"/>
+      <line x1="310" y1="100" x2="310" y2="115" stroke="#1a237e" stroke-width="2"/>
+      <line x1="500" y1="100" x2="500" y2="115" stroke="#1a237e" stroke-width="2"/>
+    </svg>
+    <figcaption>Figure 6: HOD / Admin Workflow</figcaption>
+  </figure>
+</section>
+
+<section class="page">
+  <figure>
+    <svg viewBox="0 0 620 240" width="560" xmlns="http://www.w3.org/2000/svg">
+      <rect x="10" y="10" width="600" height="220" fill="#f7f7ff" stroke="#1a237e"/>
+      <text x="310" y="30" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a237e">COMPLAINT &amp; SPAM DETECTION WORKFLOW</text>
+      <rect x="30" y="55" width="120" height="45" fill="#fff" stroke="#4a148c"/><text x="90" y="75" text-anchor="middle" font-size="10">Student submits</text><text x="90" y="90" text-anchor="middle" font-size="10">complaint + image</text>
+      <rect x="180" y="55" width="120" height="45" fill="#fff" stroke="#4a148c"/><text x="240" y="75" text-anchor="middle" font-size="10">Category selected</text><text x="240" y="90" text-anchor="middle" font-size="10">(Academic, etc.)</text>
+      <rect x="330" y="55" width="130" height="45" fill="#fff" stroke="#ef6c00"/><text x="395" y="75" text-anchor="middle" font-size="10">Spam Detection</text><text x="395" y="90" text-anchor="middle" font-size="10">Engine scores text</text>
+      <rect x="490" y="30" width="110" height="40" fill="#fff" stroke="#b71c1c"/><text x="545" y="55" text-anchor="middle" font-size="10">Flagged as SPAM</text>
+      <rect x="490" y="95" width="110" height="40" fill="#fff" stroke="#1b5e20"/><text x="545" y="120" text-anchor="middle" font-size="10">Genuine report</text>
+      <rect x="150" y="160" width="150" height="50" fill="#fff" stroke="#4a148c"/><text x="225" y="182" text-anchor="middle" font-size="10">Staff view:</text><text x="225" y="197" text-anchor="middle" font-size="10">Anonymous Student</text>
+      <rect x="330" y="160" width="150" height="50" fill="#fff" stroke="#4a148c"/><text x="405" y="182" text-anchor="middle" font-size="10">HOD view:</text><text x="405" y="197" text-anchor="middle" font-size="10">Real student name</text>
+      <line x1="150" y1="77" x2="180" y2="77" stroke="#1a237e" stroke-width="2" marker-end="url(#a3)"/>
+      <line x1="300" y1="77" x2="330" y2="77" stroke="#1a237e" stroke-width="2" marker-end="url(#a3)"/>
+      <line x1="460" y1="70" x2="490" y2="55" stroke="#1a237e" stroke-width="2" marker-end="url(#a3)"/>
+      <line x1="460" y1="85" x2="490" y2="110" stroke="#1a237e" stroke-width="2" marker-end="url(#a3)"/>
+      <line x1="545" y1="135" x2="405" y2="160" stroke="#1a237e" stroke-width="2" marker-end="url(#a3)"/>
+      <line x1="225" y1="135" x2="225" y2="160" stroke="#1a237e" stroke-width="2" marker-end="url(#a3)"/>
+      <defs><marker id="a3" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a237e"/></marker></defs>
+    </svg>
+    <figcaption>Figure 8: Complaint and Spam Detection Workflow</figcaption>
+  </figure>
+  <figure>
+    <svg viewBox="0 0 620 190" width="560" xmlns="http://www.w3.org/2000/svg">
+      <rect x="10" y="10" width="600" height="170" fill="#f7f7ff" stroke="#1a237e"/>
+      <text x="310" y="30" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a237e">OFFLINE SYNCHRONIZATION ARCHITECTURE</text>
+      <rect x="30" y="55" width="150" height="70" fill="#fff" stroke="#4a148c"/><text x="105" y="80" text-anchor="middle" font-size="10" font-weight="bold">Device Cache</text><text x="105" y="97" text-anchor="middle" font-size="9">Synced content</text><text x="105" y="112" text-anchor="middle" font-size="9">View without internet</text>
+      <rect x="235" y="55" width="150" height="70" fill="#fff" stroke="#4a148c"/><text x="310" y="80" text-anchor="middle" font-size="10" font-weight="bold">Upload Queue</text><text x="310" y="97" text-anchor="middle" font-size="9">Pending items marked</text><text x="310" y="112" text-anchor="middle" font-size="9">&ldquo;Pending upload&rdquo;</text>
+      <rect x="440" y="55" width="150" height="70" fill="#fff" stroke="#1b5e20"/><text x="515" y="80" text-anchor="middle" font-size="10" font-weight="bold">Server Sync</text><text x="515" y="97" text-anchor="middle" font-size="9">Automatic on</text><text x="515" y="112" text-anchor="middle" font-size="9">reconnection</text>
+      <line x1="180" y1="90" x2="235" y2="90" stroke="#1a237e" stroke-width="2" marker-end="url(#a4)"/>
+      <line x1="385" y1="90" x2="440" y2="90" stroke="#1a237e" stroke-width="2" marker-end="url(#a4)"/>
+      <text x="310" y="155" text-anchor="middle" font-size="10">Online: uploads allowed | Offline: read-only cached view, uploads queued</text>
+      <defs><marker id="a4" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a237e"/></marker></defs>
+    </svg>
+    <figcaption>Figure 9: Offline Synchronization Architecture</figcaption>
+  </figure>
+</section>
+
+<section class="page">
+  <figure>
+    <svg viewBox="0 0 620 300" width="540" xmlns="http://www.w3.org/2000/svg">
+      <rect x="10" y="10" width="600" height="280" fill="#f7f7ff" stroke="#1a237e"/>
+      <text x="310" y="30" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a237e">DATABASE RELATIONSHIP MODEL</text>
+      <rect x="30" y="50" width="150" height="70" fill="#fff" stroke="#4a148c"/><text x="105" y="70" text-anchor="middle" font-size="10" font-weight="bold">DEPARTMENT</text><text x="105" y="88" text-anchor="middle" font-size="9">dept_id (PK)</text><text x="105" y="103" text-anchor="middle" font-size="9">name, hod_id</text>
+      <rect x="235" y="50" width="150" height="85" fill="#fff" stroke="#4a148c"/><text x="310" y="70" text-anchor="middle" font-size="10" font-weight="bold">USER</text><text x="310" y="88" text-anchor="middle" font-size="9">user_id (PK)</text><text x="310" y="103" text-anchor="middle" font-size="9">name, role</text><text x="310" y="118" text-anchor="middle" font-size="9">dept_id (FK)</text>
+      <rect x="440" y="50" width="150" height="70" fill="#fff" stroke="#4a148c"/><text x="515" y="70" text-anchor="middle" font-size="10" font-weight="bold">CONTENT</text><text x="515" y="88" text-anchor="middle" font-size="9">content_id (PK)</text><text x="515" y="103" text-anchor="middle" font-size="9">type, image, author</text>
+      <rect x="30" y="175" width="150" height="70" fill="#fff" stroke="#4a148c"/><text x="105" y="195" text-anchor="middle" font-size="10" font-weight="bold">ATTENDANCE</text><text x="105" y="213" text-anchor="middle" font-size="9">session_id (PK)</text><text x="105" y="228" text-anchor="middle" font-size="9">student, status</text>
+      <rect x="235" y="175" width="150" height="70" fill="#fff" stroke="#4a148c"/><text x="310" y="195" text-anchor="middle" font-size="10" font-weight="bold">COMPLAINT</text><text x="310" y="213" text-anchor="middle" font-size="9">complaint_id (PK)</text><text x="310" y="228" text-anchor="middle" font-size="9">category, spam_flag</text>
+      <rect x="440" y="175" width="150" height="70" fill="#fff" stroke="#4a148c"/><text x="515" y="195" text-anchor="middle" font-size="10" font-weight="bold">CERTIFICATE</text><text x="515" y="213" text-anchor="middle" font-size="9">cert_id (PK)</text><text x="515" y="228" text-anchor="middle" font-size="9">user_id, image</text>
+      <line x1="180" y1="85" x2="235" y2="85" stroke="#1a237e" stroke-width="2"/>
+      <line x1="385" y1="85" x2="440" y2="85" stroke="#1a237e" stroke-width="2"/>
+      <line x1="310" y1="135" x2="310" y2="175" stroke="#1a237e" stroke-width="2"/>
+      <line x1="515" y1="120" x2="515" y2="175" stroke="#1a237e" stroke-width="2"/>
+      <text x="310" y="270" text-anchor="middle" font-size="9">All entities are scoped by dept_id to enforce department isolation</text>
+    </svg>
+    <figcaption>Figure 10: SIOT Connect Database Relationship Model</figcaption>
+  </figure>
+
+  <p><b>Principal Workflow (Figure 7):</b> The Principal is the college-level authority. In the proposed extended version, the Principal can view college-wide reports, publish common notices visible to all departments and monitor department-level statistics without modifying departmental academic records.</p>
+  <figure>
+    <svg viewBox="0 0 620 120" width="540" xmlns="http://www.w3.org/2000/svg">
+      <rect x="10" y="10" width="600" height="100" fill="#f7f7ff" stroke="#1a237e"/>
+      <text x="310" y="30" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a237e">PRINCIPAL WORKFLOW (COLLEGE-WIDE)</text>
+      <rect x="40" y="45" width="150" height="50" fill="#fff" stroke="#4a148c"/><text x="115" y="68" text-anchor="middle" font-size="10">View college-wide</text><text x="115" y="83" text-anchor="middle" font-size="10">reports</text>
+      <rect x="235" y="45" width="150" height="50" fill="#fff" stroke="#4a148c"/><text x="310" y="68" text-anchor="middle" font-size="10">Publish common</text><text x="310" y="83" text-anchor="middle" font-size="10">notices</text>
+      <rect x="430" y="45" width="150" height="50" fill="#fff" stroke="#4a148c"/><text x="505" y="68" text-anchor="middle" font-size="10">Monitor all</text><text x="505" y="83" text-anchor="middle" font-size="10">departments</text>
+    </svg>
+    <figcaption>Figure 7: Principal Workflow</figcaption>
+  </figure>
+</section>
+
+<section class="page">
+  <h3>3.2 Action Plan</h3>
+  <p>The project is planned and executed over the academic semester in phases. Each week includes design, implementation and testing activities performed by the four team members.</p>
+  <table>
+    <caption class="small" style="caption-side:bottom;">Table 4: Action Plan / Project Schedule</caption>
+    <tr><th>Phase</th><th>Activity</th><th>Duration</th><th>Responsibility</th></tr>
+    <tr><td>1</td><td>Requirement study, problem statement and literature survey</td><td>Week 1&ndash;2</td><td>All members</td></tr>
+    <tr><td>2</td><td>System design, database schema, role and department rules</td><td>Week 3&ndash;4</td><td>All members</td></tr>
+    <tr><td>3</td><td>Authentication and role-based login module</td><td>Week 5</td><td>Pratham Kadu</td></tr>
+    <tr><td>4</td><td>Notices, announcements, assignments and image upload</td><td>Week 6&ndash;7</td><td>Mayur Bhosale</td></tr>
+    <tr><td>5</td><td>Attendance verification and final upload module</td><td>Week 8</td><td>Anuj Bhoir</td></tr>
+    <tr><td>6</td><td>Complaint box, anonymity and spam detection</td><td>Week 9</td><td>Akash Thakare</td></tr>
+    <tr><td>7</td><td>Learning hub and private certificate module</td><td>Week 10</td><td>Pratham Kadu, Mayur Bhosale</td></tr>
+    <tr><td>8</td><td>Offline caching and synchronization</td><td>Week 11</td><td>Anuj Bhoir, Akash Thakare</td></tr>
+    <tr><td>9</td><td>Testing on real devices and bug fixing</td><td>Week 12</td><td>All members</td></tr>
+    <tr><td>10</td><td>APK packaging, documentation and report preparation</td><td>Week 13&ndash;14</td><td>All members</td></tr>
+  </table>
+  <p style="margin-top:14px;">The team follows a weekly review meeting with the internal guide to present progress, discuss problems and finalize the next set of tasks. Version control using Git and GitHub is used so that all four members can work on different modules without conflicts.</p>
+</section>
+
+<!-- ================= ADVANTAGES ================= -->
+<section class="page">
+  <h2 class="chapter">Advantages and Disadvantages</h2>
+  <h3>Advantages</h3>
+  <ul>
+    <li>Centralized access to all academic information through a single mobile application.</li>
+    <li>Role-based access control ensures that each user sees only the information relevant to them.</li>
+    <li>Department-based data isolation prevents unauthorized cross-department access.</li>
+    <li>Digital notices and announcements reduce paperwork and improve communication speed.</li>
+    <li>Attendance verified by staff increases reliability of attendance records.</li>
+    <li>Anonymous complaint submission encourages students to report genuine problems.</li>
+    <li>Spam detection reduces irrelevant or repeated complaints, saving administrative time.</li>
+    <li>Learning Hub helps students acquire additional skills beyond the classroom.</li>
+    <li>Private certificate storage allows students to maintain a personal achievement record.</li>
+    <li>Offline-first design allows previously synchronized information to be viewed without internet.</li>
+    <li>Image and document uploads make communication clearer and more evidence-based.</li>
+    <li>Scalable architecture supports additional departments and future modules.</li>
+  </ul>
+  <h3>Disadvantages / Limitations</h3>
+  <ul>
+    <li>Uploading and synchronizing data requires an active internet connection.</li>
+    <li>Debug/test builds require manual installation because they are not distributed through the Play Store.</li>
+    <li>Local data is stored per device; a cloud backend is required for true multi-device synchronization.</li>
+    <li>Users must be trained to follow correct usage of role-based functions.</li>
+    <li>Spam detection is heuristic and may occasionally misclassify unusual but genuine complaints.</li>
+    <li>Security depends on correct backend validation and server configuration.</li>
+  </ul>
+</section>
+
+<!-- ================= CONCLUSION ================= -->
+<section class="page">
+  <h2 class="chapter">Conclusion</h2>
+  <p>The project &ldquo;SIOT Connect &ndash; Smart Campus Management System&rdquo; provides a centralized, role-based and department-aware mobile platform for Saraswati Institute of Technology, Kharghar. The application digitizes notices, announcements, assignments, notes, attendance, learning resources, certificates and complaints, and makes them available through a single Android application.</p>
+  <p>The department-based authorization model ensures that each HOD controls only their own department, while staff manage permitted academic content for their department and students receive reliable, read-only access to official information. Staff-verified attendance, anonymous complaints with spam detection and private certificate storage add practical value and address real problems faced by students and staff.</p>
+  <p>The offline-first approach makes the application usable even in low-connectivity situations, which is important for a campus environment. The system reduces paperwork, improves communication, protects student privacy and provides a foundation on which further modules can be built.</p>
+  <p><b>Future Scope:</b></p>
+  <ul>
+    <li>Cloud backend (for example Firebase or a Node.js/PostgreSQL service) for real multi-device synchronization.</li>
+    <li>Push notifications for notices, assignments and attendance.</li>
+    <li>QR-code based attendance verification.</li>
+    <li>Timetable, results and library modules.</li>
+    <li>College-wide Principal dashboard and analytics.</li>
+    <li>Publishing a signed release build on the Google Play Store.</li>
+  </ul>
+</section>
+
+<!-- ================= REFERENCES ================= -->
+<section class="page">
+  <h2 class="chapter">References</h2>
+  <ol>
+    <li>Android Developers Documentation, &ldquo;Modern Android Development&rdquo;, Google. Available: https://developer.android.com</li>
+    <li>Capacitor Documentation, &ldquo;Build native mobile applications with web technology&rdquo;. Available: https://capacitorjs.com/docs</li>
+    <li>Node.js Documentation. Available: https://nodejs.org/en/docs</li>
+    <li>Express.js Documentation. Available: https://expressjs.com</li>
+    <li>PostgreSQL Documentation. Available: https://www.postgresql.org/docs</li>
+    <li>Prisma ORM Documentation. Available: https://www.prisma.io/docs</li>
+    <li>MDN Web Docs, &ldquo;Progressive Web Apps and Service Workers&rdquo;. Available: https://developer.mozilla.org</li>
+    <li>Maharashtra State Board of Technical Education (MSBTE), Diploma Curriculum and Project Guidelines, 2026.</li>
+    <li>R. S. Pressman, <i>Software Engineering: A Practitioner&rsquo;s Approach</i>, McGraw-Hill Education.</li>
+    <li>E. Elmasri and S. Navathe, <i>Fundamentals of Database Systems</i>, Pearson Education.</li>
+    <li>W3C, &ldquo;Web Content Accessibility Guidelines (WCAG)&rdquo;. Available: https://www.w3.org/WAI</li>
+    <li>Saraswati Institute of Technology, Kharghar &ndash; Institutional Handbook and Academic Guidelines, 2026-2027.</li>
+  </ol>
+</section>
+
+</body>
+</html>

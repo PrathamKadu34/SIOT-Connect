@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>SIOT Connect — Smart Campus</title>
+<meta name="description" content="SIOT Connect — smart campus management for Saraswati Institute of Technology: approvals, notices, attendance QR, learning and complaints.">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#02284f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="logo-tree.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="bgfx"><span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span><span class="orb o4"></span><span class="grain"></span></div>
+<div id="splash">
+  <div class="splash-card">
+    <img src="logo-anim.svg" alt="SIOT">
+    <h2>SIOT <span>Connect</span></h2>
+    <p>SMART CAMPUS MANAGEMENT</p>
+    <div class="splash-bar"><i></i></div>
+  </div>
+</div>
+<div id="app">
+  <div id="netbar" class="net-on">Connecting…</div>
+  <div id="auth-view"></div>
+  <div id="main-view" class="hidden">
+    <header id="appbar">
+      <img src="logo-tree.svg" id="applogo" alt="SIOT">
+      <div class="hdr-txt">
+        <h1>SIOT Connect</h1>
+        <p id="userline"></p>
+      </div>
+      <button id="bell" class="icon-btn" type="button" aria-label="Notifications">
+        <span aria-hidden="true">🔔</span><span id="bellBadge" class="notif-badge hidden"></span>
+      </button>
+      <span id="rolepill"></span>
+    </header>
+    <main id="page" aria-live="polite"></main>
+    <nav id="bottomnav" aria-label="Primary"></nav>
+  </div>
+</div>
+<div id="modal" class="hidden" role="dialog" aria-modal="true"><div id="modal-box"></div></div>
+<script src="app.js"></script>
+<script>
+  if ('serviceWorker' in navigator && !window.Capacitor) {
+    window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+  }
+</script>
+</body>
+</html>
